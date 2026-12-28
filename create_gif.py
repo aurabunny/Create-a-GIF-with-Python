@@ -6,4 +6,4 @@ images = []
 for filename in filenames:
     images.append(iio.imread(filename))  # Read each image and append to the list
 
-iio.imwrite('team.gif', images, duration = 500, loop = 0)  #Each image should last 500 milliseconds non repeat.
+iio.imwrite('team.gif', images, duration = 500, loop = 0)  # Create the GIF with a 500ms delay between frames repeat forever
